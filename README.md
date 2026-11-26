@@ -1,6 +1,6 @@
 # CV Generator
 
-A web-based CV Generator built with **Python and Django** that allows users to create, manage, edit, and download professional resumes in PDF format.
+A modern CV-Generator web application built with Python and Django.
 
 ## 🚀 Overview
 
