@@ -1,6 +1,6 @@
 # CV Generator
 
-A modern CV-Generator web application built with Python and Django.
+A modern **Real Estate & E-Commerce web application** built with **Python and Django**.
 
 ## 🚀 Overview
 
