@@ -3,6 +3,7 @@ from django.db import models
 
 
 class Profile(models.Model):
+    session_key = models.CharField(max_length=40, db_index=True, default='')
     name = models.CharField(max_length=100)
     email = models.EmailField()
     phone = models.CharField()
