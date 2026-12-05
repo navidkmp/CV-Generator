@@ -1,3 +1,10 @@
+## Project Review
+
+  ![Home page](screenshots/CV-Generator.webp)
+  ![Home page](screenshots/CV-Generator1.webp)
+
+---
+
 # CV Generator
 
 A modern **CV-Generator web application** built with **Python and Django**.
